@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Your session has expired. Please log in again and rewrite the last "
-    "hour from memory — apparently, that was our backup."
+    "Your session has expired. Please log in again and retype the last "
+    "hour from memory — that was our entire backup system."
 )
 
 
